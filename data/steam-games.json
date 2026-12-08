@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:04:48.956Z",
+  "updatedAt": "2026-12-08T06:23:30.016Z",
   "games": [
     {
       "appid": 2357570,
@@ -13,7 +13,7 @@
       "appid": 714010,
       "name": "Aimlabs",
       "playtimeForever": 5492,
-      "playtime2Weeks": 416,
+      "playtime2Weeks": 359,
       "lastPlayedDate": "2026-12-06",
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/d5e9221e92990e5736994f070ffcd7c4e3af9345/header.jpg?t=1796087739"
     },
@@ -76,17 +76,17 @@
     {
       "appid": 568220,
       "name": "Lobotomy Corporation",
-      "playtimeForever": 1436,
-      "playtime2Weeks": 429,
+      "playtimeForever": 1612,
+      "playtime2Weeks": 604,
       "lastPlayedDate": "2026-12-07",
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/568220/header.jpg?t=1636694188"
     },
     {
       "appid": 1973530,
       "name": "Limbus Company",
-      "playtimeForever": 952,
-      "playtime2Weeks": 0,
-      "lastPlayedDate": "2026-03-10",
+      "playtimeForever": 1335,
+      "playtime2Weeks": 383,
+      "lastPlayedDate": "2026-12-08",
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1796298951"
     },
     {
@@ -247,7 +247,7 @@
       "playtimeForever": 148,
       "playtime2Weeks": 0,
       "lastPlayedDate": "2026-10-31",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3784030/441ff79feb6f3e92a5a6ed4a1d4b89c79e275644/header.jpg?t=1794320501"
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3784030/441ff79feb6f3e92a5a6ed4a1d4b89c79e275644/header.jpg?t=1796654585"
     },
     {
       "appid": 1865060,
