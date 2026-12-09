@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:23:30.016Z",
+  "updatedAt": "2026-12-09T04:02:53.498Z",
   "games": [
     {
       "appid": 2357570,
@@ -7,13 +7,13 @@
       "playtimeForever": 6067,
       "playtime2Weeks": 0,
       "lastPlayedDate": "2026-11-02",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/5c208b2699cd38ed6125d039be388fa744db54a4/header_alt_assets_23.jpg?t=1793732501"
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/32426bd27ad8b76d17a19452ffb56f327a1b7fec/header_alt_assets_24.jpg?t=1796757874"
     },
     {
       "appid": 714010,
       "name": "Aimlabs",
       "playtimeForever": 5492,
-      "playtime2Weeks": 359,
+      "playtime2Weeks": 317,
       "lastPlayedDate": "2026-12-06",
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/d5e9221e92990e5736994f070ffcd7c4e3af9345/header.jpg?t=1796087739"
     },
@@ -71,7 +71,7 @@
       "playtimeForever": 1687,
       "playtime2Weeks": 0,
       "lastPlayedDate": "2026-09-28",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/c5cf48bd5676caa7e505ef7e552598d2a01effcd/header_alt_assets_11.jpg?t=1796321605"
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1796752952"
     },
     {
       "appid": 568220,
@@ -84,10 +84,10 @@
     {
       "appid": 1973530,
       "name": "Limbus Company",
-      "playtimeForever": 1335,
-      "playtime2Weeks": 383,
+      "playtimeForever": 1519,
+      "playtime2Weeks": 566,
       "lastPlayedDate": "2026-12-08",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1796298951"
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1796719596"
     },
     {
       "appid": 394360,
@@ -159,7 +159,7 @@
       "playtimeForever": 328,
       "playtime2Weeks": 0,
       "lastPlayedDate": "2026-08-15",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606150/b6b0789b397ed98c8c5871dd2f99945a8fea0332/header.jpg?t=1796291956"
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606150/b6b0789b397ed98c8c5871dd2f99945a8fea0332/header.jpg?t=1796732654"
     },
     {
       "appid": 2881370,
