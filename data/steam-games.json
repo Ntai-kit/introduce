@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T04:02:53.498Z",
+  "updatedAt": "2026-12-10T08:09:15.508Z",
   "games": [
     {
       "appid": 2357570,
@@ -15,7 +15,7 @@
       "playtimeForever": 5492,
       "playtime2Weeks": 317,
       "lastPlayedDate": "2026-12-06",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/d5e9221e92990e5736994f070ffcd7c4e3af9345/header.jpg?t=1796087739"
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/d5e9221e92990e5736994f070ffcd7c4e3af9345/header.jpg?t=1796842117"
     },
     {
       "appid": 3678970,
@@ -63,7 +63,7 @@
       "playtimeForever": 2001,
       "playtime2Weeks": 0,
       "lastPlayedDate": "2024-08-02",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1407200/d5229c10d2982f9f43471eb6184a2f89da960169/header_alt_assets_29.jpg?t=1796387011"
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1407200/d5229c10d2982f9f43471eb6184a2f89da960169/header_alt_assets_29.jpg?t=1796832693"
     },
     {
       "appid": 381210,
@@ -84,9 +84,9 @@
     {
       "appid": 1973530,
       "name": "Limbus Company",
-      "playtimeForever": 1519,
-      "playtime2Weeks": 566,
-      "lastPlayedDate": "2026-12-08",
+      "playtimeForever": 1556,
+      "playtime2Weeks": 603,
+      "lastPlayedDate": "2026-12-09",
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1796719596"
     },
     {
@@ -127,7 +127,7 @@
       "playtimeForever": 582,
       "playtime2Weeks": 0,
       "lastPlayedDate": "2026-09-06",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124120/f057c1e043ad78892a4e7dd7b320b5f0825fd0f5/header_alt_assets_10_japanese.jpg?t=1796318917"
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124120/f057c1e043ad78892a4e7dd7b320b5f0825fd0f5/header_alt_assets_10_japanese.jpg?t=1796806132"
     },
     {
       "appid": 3564400,
@@ -207,7 +207,7 @@
       "playtimeForever": 188,
       "playtime2Weeks": 0,
       "lastPlayedDate": "2026-09-06",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1534980/bb14b5edf274a220c7c136e061eba8df3246e40a/header_alt_assets_7_japanese.jpg?t=1795653654"
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1534980/bb14b5edf274a220c7c136e061eba8df3246e40a/header_alt_assets_7_japanese.jpg?t=1796866751"
     },
     {
       "appid": 3241660,
