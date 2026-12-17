@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:49:50.872Z",
+  "updatedAt": "2026-12-17T22:42:30.189Z",
   "games": [
     {
       "appid": 2357570,
@@ -13,7 +13,7 @@
       "appid": 714010,
       "name": "Aimlabs",
       "playtimeForever": 5594,
-      "playtime2Weeks": 215,
+      "playtime2Weeks": 171,
       "lastPlayedDate": "2026-12-16",
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/d5e9221e92990e5736994f070ffcd7c4e3af9345/header.jpg?t=1796842117"
     },
@@ -95,7 +95,7 @@
       "playtimeForever": 935,
       "playtime2Weeks": 0,
       "lastPlayedDate": "2026-07-07",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394360/67bbd0057627fc2244793bcdd09260c2539499cf/header.jpg?t=1795531455"
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394360/67bbd0057627fc2244793bcdd09260c2539499cf/header.jpg?t=1797515928"
     },
     {
       "appid": 2656490,
@@ -151,7 +151,7 @@
       "playtimeForever": 369,
       "playtime2Weeks": 0,
       "lastPlayedDate": "2026-09-04",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974480/bc9e0b431a65a7f47d9fb6afb70e6fde05d1ece9/header_alt_assets_2_japanese.jpg?t=1797446567"
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974480/351616c0e5c35cb760f6164b3557b60af3b5c782/header.jpg?t=1797535260"
     },
     {
       "appid": 606150,
