@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:54:24.461Z",
+  "updatedAt": "2026-12-17T00:49:50.872Z",
   "games": [
     {
       "appid": 2357570,
@@ -7,13 +7,13 @@
       "playtimeForever": 6067,
       "playtime2Weeks": 0,
       "lastPlayedDate": "2026-11-02",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/32426bd27ad8b76d17a19452ffb56f327a1b7fec/header_alt_assets_24.jpg?t=1796928729"
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/32426bd27ad8b76d17a19452ffb56f327a1b7fec/header_alt_assets_24.jpg?t=1797461827"
     },
     {
       "appid": 714010,
       "name": "Aimlabs",
-      "playtimeForever": 5553,
-      "playtime2Weeks": 211,
+      "playtimeForever": 5594,
+      "playtime2Weeks": 215,
       "lastPlayedDate": "2026-12-16",
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/d5e9221e92990e5736994f070ffcd7c4e3af9345/header.jpg?t=1796842117"
     },
@@ -151,7 +151,7 @@
       "playtimeForever": 369,
       "playtime2Weeks": 0,
       "lastPlayedDate": "2026-09-04",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974480/bc9e0b431a65a7f47d9fb6afb70e6fde05d1ece9/header_alt_assets_2_japanese.jpg?t=1797370298"
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974480/bc9e0b431a65a7f47d9fb6afb70e6fde05d1ece9/header_alt_assets_2_japanese.jpg?t=1797446567"
     },
     {
       "appid": 606150,
@@ -175,7 +175,7 @@
       "playtimeForever": 276,
       "playtime2Weeks": 0,
       "lastPlayedDate": "2026-07-23",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/header.jpg?t=1774006124"
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/header.jpg?t=1797432275"
     },
     {
       "appid": 289070,
@@ -183,7 +183,7 @@
       "playtimeForever": 260,
       "playtime2Weeks": 0,
       "lastPlayedDate": "2026-09-09",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg?t=1792718069"
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/45313f1ddb68c91c639ae4c9c6938e7dcf214b82/header.jpg?t=1797456354"
     },
     {
       "appid": 2379780,
@@ -239,7 +239,7 @@
       "playtimeForever": 148,
       "playtime2Weeks": 0,
       "lastPlayedDate": "2025-10-19",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835570/header.jpg?t=1783085442"
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835570/header.jpg?t=1797423320"
     },
     {
       "appid": 3784030,
