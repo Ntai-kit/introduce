@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:40:43.000Z",
+  "updatedAt": "2026-12-19T21:57:41.457Z",
   "games": [
     {
       "appid": 2357570,
@@ -12,8 +12,8 @@
     {
       "appid": 714010,
       "name": "Aimlabs",
-      "playtimeForever": 5611,
-      "playtime2Weeks": 187,
+      "playtimeForever": 5658,
+      "playtime2Weeks": 191,
       "lastPlayedDate": "2026-12-19",
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/d5e9221e92990e5736994f070ffcd7c4e3af9345/header.jpg?t=1796842117"
     },
@@ -85,7 +85,7 @@
       "appid": 568220,
       "name": "Lobotomy Corporation",
       "playtimeForever": 1612,
-      "playtime2Weeks": 604,
+      "playtime2Weeks": 506,
       "lastPlayedDate": "2026-12-07",
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/568220/header.jpg?t=1636694188"
     },
