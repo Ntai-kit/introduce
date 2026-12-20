@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:57:41.457Z",
+  "updatedAt": "2026-12-20T22:13:08.759Z",
   "games": [
     {
       "appid": 2357570,
@@ -13,7 +13,7 @@
       "appid": 714010,
       "name": "Aimlabs",
       "playtimeForever": 5658,
-      "playtime2Weeks": 191,
+      "playtime2Weeks": 165,
       "lastPlayedDate": "2026-12-19",
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/d5e9221e92990e5736994f070ffcd7c4e3af9345/header.jpg?t=1796842117"
     },
@@ -23,7 +23,7 @@
       "playtimeForever": 4071,
       "playtime2Weeks": 0,
       "lastPlayedDate": "2026-08-14",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3678970/be640d1ea4db8d9139069e3799d8d4553f0c2131/header.jpg?t=1796086586"
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3678970/be640d1ea4db8d9139069e3799d8d4553f0c2131/header.jpg?t=1797742002"
     },
     {
       "appid": 1973530,
@@ -85,7 +85,7 @@
       "appid": 568220,
       "name": "Lobotomy Corporation",
       "playtimeForever": 1612,
-      "playtime2Weeks": 506,
+      "playtime2Weeks": 175,
       "lastPlayedDate": "2026-12-07",
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/568220/header.jpg?t=1636694188"
     },
@@ -138,6 +138,14 @@
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564400/f79ed09dbcd565b25b08397c84fd8ed37af0f6ec/header.jpg?t=1771898853"
     },
     {
+      "appid": 1931770,
+      "name": "Chants of Sennaar",
+      "playtimeForever": 528,
+      "playtime2Weeks": 252,
+      "lastPlayedDate": "2026-12-21",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/header.jpg?t=1797432275"
+    },
+    {
       "appid": 2584990,
       "name": "Shadowverse: Worlds Beyond",
       "playtimeForever": 497,
@@ -168,14 +176,6 @@
       "playtime2Weeks": 0,
       "lastPlayedDate": "2026-08-24",
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2881370/1fa543b95b454e88892217d7f8f36ed70f5d1199/header_japanese.jpg?t=1793701672"
-    },
-    {
-      "appid": 1931770,
-      "name": "Chants of Sennaar",
-      "playtimeForever": 276,
-      "playtime2Weeks": 0,
-      "lastPlayedDate": "2026-07-23",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/header.jpg?t=1797432275"
     },
     {
       "appid": 289070,
