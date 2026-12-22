@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:13:08.759Z",
+  "updatedAt": "2026-12-22T01:15:43.311Z",
   "games": [
     {
       "appid": 2357570,
@@ -23,13 +23,13 @@
       "playtimeForever": 4071,
       "playtime2Weeks": 0,
       "lastPlayedDate": "2026-08-14",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3678970/be640d1ea4db8d9139069e3799d8d4553f0c2131/header.jpg?t=1797742002"
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3678970/98d56603be07dbe8d9671a35ca02a8f6ed7ab528/header_alt_assets_2_japanese.jpg?t=1797832032"
     },
     {
       "appid": 1973530,
       "name": "Limbus Company",
       "playtimeForever": 2631,
-      "playtime2Weeks": 1678,
+      "playtime2Weeks": 1295,
       "lastPlayedDate": "2026-12-13",
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1797596506"
     },
@@ -85,7 +85,7 @@
       "appid": 568220,
       "name": "Lobotomy Corporation",
       "playtimeForever": 1612,
-      "playtime2Weeks": 175,
+      "playtime2Weeks": 0,
       "lastPlayedDate": "2026-12-07",
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/568220/header.jpg?t=1636694188"
     },
@@ -152,6 +152,14 @@
       "playtime2Weeks": 0,
       "lastPlayedDate": "2025-07-02",
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584990/bab5a90e2765d340ca3ba8553e1b0ee679176dda/header_japanese.jpg?t=1796092853"
+    },
+    {
+      "appid": 4066520,
+      "name": "Trust Your Gut",
+      "playtimeForever": 447,
+      "playtime2Weeks": 447,
+      "lastPlayedDate": "2026-12-22",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4066520/7d8e896a5c8c2f2682ff18ef6dc538a62675e88b/header_japanese.jpg?t=1797490096"
     },
     {
       "appid": 974480,
