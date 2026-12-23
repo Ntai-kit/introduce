@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:45:09.360Z",
+  "updatedAt": "2026-12-23T23:41:02.233Z",
   "games": [
     {
       "appid": 2357570,
@@ -29,7 +29,7 @@
       "appid": 1973530,
       "name": "Limbus Company",
       "playtimeForever": 2631,
-      "playtime2Weeks": 1112,
+      "playtime2Weeks": 1074,
       "lastPlayedDate": "2026-12-13",
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1797596506"
     },
@@ -207,7 +207,7 @@
       "playtimeForever": 223,
       "playtime2Weeks": 0,
       "lastPlayedDate": "2024-05-18",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049590/cc407c5386e0374e0dca503419847562a53bfbf0/header.jpg?t=1794879050"
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049590/cfcafba40ff95f0f2aebeb2095c6ba70b69116cb/header.jpg?t=1798015185"
     },
     {
       "appid": 1534980,
@@ -272,6 +272,14 @@
       "playtime2Weeks": 0,
       "lastPlayedDate": "2026-09-05",
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/4ff95c9098db8140c41380056e29b55ab7c5f851/header_japanese.jpg?t=1797576406"
+    },
+    {
+      "appid": 2442460,
+      "name": "Citizen Sleeper 2: Starward Vector",
+      "playtimeForever": 122,
+      "playtime2Weeks": 122,
+      "lastPlayedDate": "2026-12-23",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2442460/84b49c00e7c5eabf1c186bcabb7dad34057d4a19/header_japanese.jpg?t=1797545823"
     }
   ]
 }
