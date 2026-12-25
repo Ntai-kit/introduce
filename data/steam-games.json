@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:24:03.016Z",
+  "updatedAt": "2026-12-25T23:22:38.127Z",
   "games": [
     {
       "appid": 2357570,
@@ -29,7 +29,7 @@
       "appid": 1973530,
       "name": "Limbus Company",
       "playtimeForever": 2631,
-      "playtime2Weeks": 714,
+      "playtime2Weeks": 262,
       "lastPlayedDate": "2026-12-13",
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1797596506"
     },
