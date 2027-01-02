@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T00:11:26.001Z",
+  "updatedAt": "2027-01-02T00:32:27.922Z",
   "games": [
     {
       "appid": 2357570,
@@ -13,7 +13,7 @@
       "appid": 714010,
       "name": "Aimlabs",
       "playtimeForever": 5689,
-      "playtime2Weeks": 94,
+      "playtime2Weeks": 78,
       "lastPlayedDate": "2026-12-30",
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/d5e9221e92990e5736994f070ffcd7c4e3af9345/header.jpg?t=1796842117"
     },
@@ -28,9 +28,9 @@
     {
       "appid": 1973530,
       "name": "Limbus Company",
-      "playtimeForever": 2932,
-      "playtime2Weeks": 301,
-      "lastPlayedDate": "2027-01-01",
+      "playtimeForever": 3231,
+      "playtime2Weeks": 599,
+      "lastPlayedDate": "2027-01-02",
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1797596506"
     },
     {
@@ -215,7 +215,7 @@
       "playtimeForever": 188,
       "playtime2Weeks": 0,
       "lastPlayedDate": "2026-09-06",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1534980/bb14b5edf274a220c7c136e061eba8df3246e40a/header_alt_assets_7_japanese.jpg?t=1797553109"
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1534980/header.jpg?t=1797553109"
     },
     {
       "appid": 3241660,
@@ -223,7 +223,7 @@
       "playtimeForever": 167,
       "playtime2Weeks": 0,
       "lastPlayedDate": "2026-02-13",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897"
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/1ea445e044a2d5b09cfa8291350b63ebed6e5741/header.jpg?t=1796910897"
     },
     {
       "appid": 3845070,
